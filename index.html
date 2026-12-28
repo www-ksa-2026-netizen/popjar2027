@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pop Jar كوكيز</title>
+<meta name="claude:search" content="موقع متجر كوكيز Pop Jar بالعربية بأسلوب سينمائي يتحرك مع التمرير: كلمة عملاقة تعبر الكاميرا بين حروفها، ثم تظهر البوكسات والكيكة والبرطمان على خلفية وردية بنصوص زرقاء، ولكل بوكس حركة انتقال مختلفة، ثم فيديو غمس الكوكيز في الصوص. يختار الزائر المنتجات في سلة ويرسل الطلب على الواتساب. Arabic cookie shop, scroll-driven product website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700&display=swap">
+<style>
+/* ألوان اللوجو: خلفية وردية ونصوص زرقاء */
+@font-face{font-family:"Thick Naskh";src:url(thick-naskh.woff) format("woff");font-display:swap}
+@font-face{font-family:Anton;src:url(anton.woff) format("woff");font-display:block}
+:root{color-scheme:light;--blue:#0236b6;--deep:#02267f;--hot:#fe4ec2;--pink:#ffb5e1;--soft:#ffe3f5;--gut:max(6vw,18px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--pink)}
+body{margin:0;background:var(--pink);color:var(--deep);font:500 18px/1.65 "Baloo Bhaijaan 2",Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Thick Naskh","Baloo Bhaijaan 2",Tahoma,sans-serif;font-weight:400;margin:0;color:var(--blue);text-wrap:balance}
+p{margin:0}img{display:block;max-width:100%;height:auto}button,input,textarea{font:inherit;color:inherit}s{opacity:.75}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;white-space:nowrap;padding:8px 28px;border:0;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;cursor:pointer}.btn:hover{background:var(--deep)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}[hidden]{display:none!important}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:6;display:flex;align-items:center;gap:22px;padding:8px var(--gut)}header.solid{background:var(--pink)}
+header img{width:60px}header a.l{color:var(--blue);text-decoration:none;font-weight:700;padding:10px 2px}header a.l:hover{color:var(--deep);text-decoration:underline}
+#open{margin-inline-start:auto;min-height:46px;padding:6px 20px}#open b{display:grid;place-items:center;min-width:26px;height:26px;border-radius:99px;background:#fff;color:var(--blue);line-height:1}
+#tabs{position:fixed;z-index:5;top:84px;left:50%;display:flex;gap:2px;padding:4px;border-radius:99px;background:#fff;transform:translate(-50%,-160px);visibility:hidden;transition:transform .35s,visibility .35s;white-space:nowrap}
+#tabs.on{transform:translate(-50%,0);visibility:visible}
+#tabs a{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 18px;border-radius:99px;color:var(--blue);text-decoration:none;font-size:16px;font-weight:700}#tabs a[aria-current]{background:var(--blue);color:#fff}
+@media(max-width:480px){#tabs a{padding:0 12px;font-size:15px}}
+</style>
+<header id="bar"><a href="#top" aria-label="Pop Jar، أعلى الصفحة"><img src="img/logo.webp" width="660" height="645" alt="Pop Jar"></a>
+<a class="l" href="#boxes">المنيو</a><a class="l" href="#contact">تواصل</a>
+<button class="btn" id="open" type="button">السلة <b id="count">0</b></button></header>
+<nav id="tabs" aria-label="أقسام المنيو"><a href="#boxes"><bdi>01</bdi>بوكسات</a><a href="#occasions"><bdi>02</bdi>مناسبات</a><a href="#treats"><bdi>03</bdi>كيكة وبرطمان</a></nav>
+
+<style>
+/* بدون حركة: المشاهد تحت بعض. مع الحركة (.go): كلها فوق بعض في شاشة واحدة ثابتة */
+#top{position:relative}#pin{position:relative;overflow:clip;background:var(--pink)}
+.go #top{height:1570vh}.go #pin{position:sticky;top:0;height:100vh;height:100svh}
+.stop{position:absolute;width:1px;height:1px}
+#hero{position:relative;height:100vh;height:100svh}.go #hero{position:absolute;inset:0;height:auto}#hero>*{position:absolute}
+#glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#ffffff8c,#fff0 52%)}
+#word{inset:0;display:flex;align-items:center;justify-content:center;padding-bottom:9vh;direction:ltr;font:400 min(30.5vw,78vh)/1 Anton,Impact,sans-serif;color:var(--blue);white-space:nowrap}#gap{width:.24em;height:1em}
+#pot{left:50%;bottom:3vh;height:min(76vh,820px);aspect-ratio:560/1010;margin-left:calc(min(76vh,820px)*-.277)}#pot img{position:absolute;inset:0;width:100%;height:100%}#lid{transform-origin:45% 20%}
+#intro{z-index:2;inset:auto var(--gut) 7vh;display:flex;justify-content:space-between;align-items:end;gap:20px}#intro h1{font-size:clamp(34px,4.2vw,60px);line-height:1.25;max-width:6em}
+.scene{position:relative;min-height:100vh;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:4vw;padding:130px var(--gut) 40px}
+.go .scene{position:absolute;inset:0;min-height:0;visibility:hidden}
+.prod{position:relative;z-index:1;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;height:min(100%,78vh);will-change:transform}.prod img{width:100%;height:100%;object-fit:contain}.go .prod img{animation:float 5s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(-7px) rotate(-.8deg)}to{transform:translateY(7px) rotate(.8deg)}}
+.flip .prod{order:-1}.say{position:relative;z-index:2}
+.say h2{font-size:clamp(46px,6.4vw,92px);line-height:1.25}.say>p{max-width:34ch}.say .idx{font-size:16px;font-weight:700}
+.cost{display:flex;align-items:center;gap:16px;margin:18px 0 20px;max-width:440px}.cost i{flex:1;height:2px;background:var(--blue);transform-origin:right}.cost b{font-size:38px;line-height:1;color:var(--blue)}.cost s{font-size:22px;margin-inline-end:6px}
+.act{max-width:230px}.act .btn{width:100%}
+.num{position:absolute;top:14vh;inset-inline-start:calc(var(--gut) + 14vw);font:400 min(58vh,40vw)/1 Anton,Impact,sans-serif;color:transparent;-webkit-text-stroke:2px #0236b659;direction:ltr}.flip .num{inset-inline:auto calc(var(--gut) + 10vw)}
+.big{position:absolute;top:15vh;left:0;right:0;text-align:center;font:400 min(19.5vw,44vh)/1.1 Anton,Impact,sans-serif;color:#fff;white-space:nowrap;direction:ltr}.big span{display:inline-block;white-space:pre}
+.wide{grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:14px;padding-top:120px}.wide .prod{order:-1;height:100%}
+.wide .say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 6vw;width:min(1060px,100%);margin:auto;align-items:center}.wide .idx{grid-row:1}.wide h2{grid-row:2/5}.wide .say>p:not(.idx){grid-column:2;grid-row:1/3}.wide .cost,.wide .act{grid-column:2;max-width:none}.wide .cost{margin:6px 0}.wide .act .btn,.wide .act .qty{max-width:230px}
+.seal{position:absolute;left:4%;top:6%;width:132px;height:132px;border-radius:50%;display:grid;place-content:center;text-align:center;line-height:1.05;font-weight:700;font-size:17px;color:var(--blue);background:var(--soft);border:7px solid var(--blue);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 6px var(--blue)}.seal b{font-size:42px}
+#bits{position:absolute;inset:0;pointer-events:none;overflow:hidden}#bits img{position:absolute;left:0;top:0;visibility:hidden}html:not(.go) #bits{display:none}
+@media(max-width:820px){#word{padding-bottom:34vh}#word>span{transform:scaleY(1.7)}#pot{height:58vh;bottom:20vh;margin-left:-16.1vh}#intro{bottom:3.5vh}#intro h1{font-size:36px}
+.scene,.wide{grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:10px;padding:140px var(--gut) 26px}.prod,.wide .prod{order:-1;height:100%;min-height:200px}.wide .say{display:block}.num,.flip .num{top:130px;inset-inline:0;text-align:center;font-size:72vw}.big{top:138px;font-size:19.5vw}.seal{width:104px;height:104px;font-size:14px;border-width:5px;top:0;left:0}.seal b{font-size:32px}.cost{margin:10px 0 12px}}
+</style>
+<main>
+<section id="top"><div id="pin"><div id="glow"></div>
+<div id="hero"><div id="word" aria-hidden="true"><span>POP</span><i id="gap"></i><span>JAR</span></div>
+<div id="pot"><img src="img/jar-body.webp" width="560" height="1010" alt="برطمان Pop Jar شفاف فيه كوكيز وعلبة صوص"><img id="lid" src="img/jar-lid.webp" width="560" height="1010" alt=""></div>
+<div id="intro"><h1>افتح العلبة واغمس</h1><a class="btn" href="#boxes">شوف المنيو</a></div></div>
+<article class="scene " id="s-small" data-tr="hero" data-bg="255,181,225">
+<span class="num" aria-hidden="true">01</span>
+<div class="say"><p class="idx">بوكسات، 1 من 3</p><h2>بوكس صغير</h2><p>كوكيز مغلف حبة حبة في بوكس بشريط وردي.</p><div class="cost"><span>6 حبات</span><i></i><span><b>48</b> ريال</span></div><div class="act" id="a-small"></div></div>
+<div class="prod"><img src="img/small.webp" width="848" height="890" alt="بوكسان صغيران من الكوكيز بشريط وردي"></div></article>
+<article class="scene flip" id="s-medium" data-tr="wheel" data-bg="255,206,236">
+<span class="num" aria-hidden="true">02</span>
+<div class="say"><p class="idx">بوكسات، 2 من 3</p><h2>بوكس وسط</h2><p>غطاء شفاف يبين الكوكيز، وشريط وردي جاهز للإهداء.</p><div class="cost"><span>12 حبة</span><i></i><span><b>96</b> ريال</span></div><div class="act" id="a-medium"></div></div>
+<div class="prod"><img src="img/medium.webp" width="900" height="922" alt="بوكس كوكيز وسط بغطاء شفاف وشريط وردي"></div></article>
+<article class="scene " id="s-family" data-tr="dolly" data-bg="255,181,225">
+<span class="num" aria-hidden="true">03</span>
+<div class="say"><p class="idx">بوكسات، 3 من 3</p><h2>بوكس عائلي</h2><p>وزن الحبة 70 جرام، للعزايم والجمعات.</p><div class="cost"><span>24 حبة</span><i></i><span><b>192</b> ريال</span></div><div class="act" id="a-family"></div></div>
+<div class="prod"><img src="img/family.webp" width="900" height="923" alt="بوكس كوكيز عائلي بشريط وردي"></div></article>
+<article class="scene wide" id="s-newborn" data-tr="iris" data-bg="255,154,217">
+<div class="big" aria-hidden="true">SWEET BABY</div>
+<div class="say"><p class="idx">مناسبات، 1 من 3</p><h2>كوكيز مواليد</h2><p>أشكال مزينة للمواليد. اكتب اسم المولود في ملاحظات الطلب.</p><div class="cost"><span>25 حبة</span><i></i><span><b>160</b> ريال</span></div><div class="act" id="a-newborn"></div></div>
+<div class="prod"><img src="img/newborn.webp" width="869" height="694" alt="بوكس كوكيز مواليد بأشكال مزينة وورد"></div></article>
+<article class="scene flip" id="s-mini" data-tr="drop" data-bg="255,206,236">
+<span class="num" aria-hidden="true">02</span>
+<div class="say"><p class="idx">مناسبات، 2 من 3</p><h2>كوكيز ميني</h2><p>حبات صغيرة مغلفة للتوزيع في المناسبات.</p><div class="cost"><span>30 حبة</span><i></i><span><b>150</b> ريال</span></div><div class="act" id="a-mini"></div></div>
+<div class="prod"><img src="img/mini.webp" width="870" height="693" alt="بوكس كوكيز ميني مغلف مع ورد وردي"></div></article>
+<article class="scene " id="s-ginger" data-tr="flip" data-bg="255,181,225">
+<span class="num" aria-hidden="true">03</span>
+<div class="say"><p class="idx">مناسبات، 3 من 3</p><h2>جينجر بريد</h2><p>مرسوم ومغلف حبة حبة بشريط أحمر.</p><div class="cost"><span>25 حبة</span><i></i><span><b>75</b> ريال</span></div><div class="act" id="a-ginger"></div></div>
+<div class="prod"><img src="img/ginger.webp" width="882" height="833" alt="جينجر بريد مرسوم مغلف بشرائط حمراء"></div></article>
+<article class="scene wide" id="s-cake" data-tr="roll" data-bg="255,206,236">
+<div class="big" aria-hidden="true">COOKIE CAKE</div>
+<div class="say"><p class="idx">كيكة وبرطمان، 1 من 2</p><h2>كيكة كوكيز</h2><p>كوكيز بحجم كيكة، بالشوكولاتة والورود.</p><div class="cost"><span>تكفي 5 أشخاص</span><i></i><span><b>96</b> ريال</span></div><div class="act" id="a-cake"></div></div>
+<div class="prod"><img src="img/cake.webp" width="837" height="779" alt="كيكة كوكيز بالشوكولاتة وورود وردية"></div></article>
+<article class="scene flip" id="s-jar" data-tr="tumble" data-bg="255,154,217">
+<span class="num" aria-hidden="true">02</span>
+<div class="say"><p class="idx">كيكة وبرطمان، 2 من 2</p><h2>برطمان بوب جار</h2><p>كوكيز ومعه علبة الصوص، بشريط جاهز للإهداء.</p><div class="cost"><span>برطمان واحد</span><i></i><span><s>55</s> <b>45</b> ريال</span></div><div class="act" id="a-jar"></div></div>
+<div class="prod"><img src="img/jar.webp" width="943" height="830" alt="برطمان كوكيز Pop Jar شفاف بشريط وردي"><div class="seal"><span>وفّر</span><b>10</b><span>ريال</span></div></div></article>
+
+<style>
+#s-dip{display:block;padding:0;background:#ffbae3;overflow:clip;min-height:100vh}
+#s-dip video{position:absolute;left:0;top:0;width:min(66vw,125vh);height:100%;object-fit:cover;object-position:50% 40%;-webkit-mask-image:linear-gradient(90deg,#000 58%,#0000);mask-image:linear-gradient(90deg,#000 58%,#0000)}
+#s-dip .say{position:absolute;inset-block:0;inset-inline-start:var(--gut);width:42vw;display:grid;align-content:center;justify-items:start;gap:14px}
+#s-dip h2{font-size:clamp(54px,7.6vw,118px);line-height:1.22}#s-dip h2+h2{color:var(--hot);text-shadow:2px 2px 0 var(--blue),4px 4px 0 var(--blue)}
+@media(max-width:820px){#s-dip video{width:100%;height:72%;object-position:50% 20%;-webkit-mask-image:linear-gradient(#000 70%,#0000);mask-image:linear-gradient(#000 70%,#0000)}#s-dip .say{inset:auto var(--gut) 30px;width:auto;gap:4px}#s-dip h2{font-size:62px}}
+</style>
+<article class="scene" id="s-dip" data-tr="iris" data-bg="255,186,227"><video id="film" src="dip.mp4" poster="img/dip.jpg" muted loop playsinline preload="metadata" aria-label="كوكيز ينغمس في الشوكولاتة، ثم صوص ينسكب داخل برطمان Pop Jar"></video>
+<div class="say"><h2>اغمس الكوكيز</h2><h2>في الصوص</h2><p>برطمان Pop Jar بـ 45 ريال بدل <s>55</s></p><button class="btn" type="button" data-d="1" data-id="jar" id="dipadd">أضف البرطمان للسلة</button></div></article>
+<div id="bits" aria-hidden="true"></div>
+</div><span class="stop" id="boxes"></span><span class="stop" id="occasions"></span><span class="stop" id="treats"></span></section>
+</main>
+
+<style>
+footer{position:relative;z-index:1;background:var(--pink);padding:120px var(--gut) 40px}footer h2{font-size:clamp(42px,6vw,80px);line-height:1.3}
+footer ol{list-style:none;margin:18px 0 70px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw;counter-reset:s}footer li{counter-increment:s;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:center;border-top:2px solid var(--blue);padding-top:16px}footer li::before{content:counter(s);font:400 64px/1 Anton,Impact,sans-serif;color:var(--blue)}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6vw;align-items:center}.end img{width:clamp(170px,26vw,330px)}
+.soc a{display:flex;align-items:center;gap:12px;min-height:60px;color:var(--blue);text-decoration:none;font-weight:700;border-bottom:1px solid var(--blue)}.soc a:hover{background:var(--soft)}.soc bdi{margin-inline-start:auto}
+@media(max-width:820px){footer ol,.end{grid-template-columns:minmax(0,1fr)}.end img{margin:auto;order:-1}}
+</style>
+<footer id="contact"><h2>كيف تطلب؟</h2>
+<ol><li>أضف ما تريده للسلة وحدد العدد.</li><li>أرسل لنا الطلب الجاهز في الواتساب.</li><li>نؤكد معك الموعد والاستلام والدفع.</li></ol>
+<div class="end"><div><h2>تواصل معنا</h2><div class="soc">
+<a href="https://wa.me/966541572871"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.500 19zM9 9c0 3 3 6 6 6l1-2-2-1-1 1c-1 0-2-1-2-2l1-1-1-2z"/></svg>واتساب<bdi dir="ltr">0541572871</bdi></a>
+<a href="https://www.instagram.com/pop_jar222"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>إنستقرام<bdi dir="ltr">@pop_jar222</bdi></a>
+<a href="https://www.tiktok.com/@pop_32222"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3v12a4 4 0 1 1-4-4M13 3c0 3 2.500 5.500 6 5.500"/></svg>تيك توك<bdi dir="ltr">@pop_32222</bdi></a>
+</div></div><img src="img/logo.webp" width="660" height="645" alt="شعار Pop Jar" loading="lazy"></div></footer>
+
+<style>
+.qty{display:flex;align-items:center;justify-content:space-between;background:var(--soft);border-radius:99px;font-weight:700;color:var(--blue)}
+.qty button{width:48px;height:48px;border:0;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+dialog h2{color:var(--blue)}dialog .btn{background:var(--blue);color:#fff}dialog .btn:hover{background:var(--deep)}
+dialog{border:0;padding:0;margin:0 auto 0 0;width:min(440px,100%);max-width:100%;height:100%;max-height:100%;background:#fff;color:var(--deep)}
+dialog::backdrop{background:#02267f99}
+.cart{min-height:100%;display:flex;flex-direction:column;padding:18px 20px 22px;gap:16px}
+.top{display:flex;align-items:center;justify-content:space-between}.top h2{font-size:34px}
+.x{width:46px;height:46px;border:0;border-radius:50%;background:var(--soft);color:var(--blue);font-size:26px;line-height:1;cursor:pointer}
+.row{display:grid;grid-template-columns:70px minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:2px solid var(--soft);align-items:center}
+.row img{width:70px;height:70px;object-fit:contain;border-radius:12px;background:var(--blue);padding:4px}.row strong{display:block;line-height:1.35}
+.row .qty{grid-column:2;max-width:170px}.row .qty button{width:44px;height:44px}
+label{display:grid;gap:4px;font-weight:700}
+input,textarea{width:100%;font-size:17px;font-weight:500;padding:10px 14px;border:2px solid var(--blue);border-radius:12px;background:#fff}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:20px;color:var(--blue);margin-top:auto}.sum b{font-size:30px}
+.full{display:grid;gap:14px;flex:1}[hidden]{display:none!important}
+</style>
+<dialog id="cart" aria-labelledby="ct"><div class="cart">
+  <div class="top"><h2 id="ct">سلتك</h2><button class="x" id="close" type="button" aria-label="إغلاق السلة">×</button></div>
+  <div id="empty"><p>السلة فارغة. اختر بوكس وسيظهر هنا.</p><br><button class="btn" id="back" type="button">تصفح البوكسات</button></div>
+  <div class="full" id="full">
+    <div id="rows"></div>
+    <label for="f-name">الاسم<input id="f-name" autocomplete="name"></label>
+    <label for="f-when">متى تريد الطلب؟<input id="f-when" placeholder="مثال: الخميس بعد العصر"></label>
+    <label for="f-note">ملاحظات<textarea id="f-note" rows="2" placeholder="مثال: الاسم على الكوكيز، نوع المناسبة"></textarea></label>
+    <div class="sum"><span>المجموع</span><span><b id="total">0</b> ريال</span></div>
+    <a class="btn" id="send" href="https://wa.me/966541572871">أرسل الطلب في الواتساب</a>
+  </div>
+</div></dialog>
+
+<script>
+{
+/* لتعديل المنتجات والأسعار: غيّر هذه القائمة فقط. سعر البرطمان قبل الخصم في حقل was */
+const WHATSAPP='966541572871';
+const items=[
+ {id:'small',g:'boxes',name:'بوكس صغير',full:'بوكس كوكيز صغير، 6 حبات',text:'6 حبات كوكيز.',price:48,alt:'بوكسان صغيران من الكوكيز بشريط وردي'},
+ {id:'medium',g:'boxes',name:'بوكس وسط',full:'بوكس كوكيز وسط، 12 حبة',text:'12 حبة كوكيز.',price:96,alt:'بوكس كوكيز وسط بغطاء شفاف وشريط وردي'},
+ {id:'family',g:'boxes',name:'بوكس عائلي',full:'بوكس كوكيز عائلي، 24 حبة',text:'24 حبة، وزن الحبة 70 جرام.',price:192,alt:'بوكس كوكيز عائلي بشريط وردي'},
+ {id:'newborn',g:'occasions',name:'كوكيز مواليد',full:'كوكيز مواليد أشكال، 25 حبة',text:'25 حبة بأشكال المواليد.',price:160,alt:'بوكس كوكيز مواليد بأشكال مزينة وورد'},
+ {id:'mini',g:'occasions',name:'كوكيز ميني',full:'كوكيز ميني للمناسبات، 30 حبة',text:'30 حبة للمناسبات.',price:150,alt:'بوكس كوكيز ميني مغلف مع ورد وردي'},
+ {id:'ginger',g:'occasions',name:'جينجر بريد',full:'جينجر بريد مرسوم، 25 حبة',text:'25 حبة مرسومة.',price:75,alt:'جينجر بريد مرسوم مغلف بشرائط حمراء'},
+ {id:'jar',g:'treats',name:'برطمان Pop Jar',full:'برطمان Pop Jar مع الصوص',text:'اغمس الكوكيز في الصوص.',price:45,was:55,alt:'برطمان كوكيز مع الصوص'},
+ {id:'cake',g:'treats',name:'كيكة كوكيز',full:'كيكة كوكيز',text:'حجم واحد يكفي 5 أشخاص.',price:96,alt:'كيكة كوكيز بالشوكولاتة وورود وردية'}
+];
+const $=i=>document.getElementById(i),dlg=$('cart'),F=['f-name','f-when','f-note'];
+let cart={};
+const src=p=>`img/${p.id}.webp`;
+const qty=p=>`<div class="qty"><button type="button" data-d="1" data-id="${p.id}" aria-label="زيادة ${p.name}">+</button><span aria-live="polite">${cart[p.id]}</span><button type="button" data-d="-1" data-id="${p.id}" aria-label="إنقاص ${p.name}">−</button></div>`;
+const save=()=>{try{localStorage.setItem('popjar',JSON.stringify({cart,f:F.map(i=>$(i).value)}))}catch{}};
+const message=()=>{
+ const on=items.filter(p=>cart[p.id]),v=i=>$(i).value.trim(),t=total();
+ return ['السلام عليكم، أرغب بطلب:',...on.map(p=>`• ${p.full} × ${cart[p.id]}: ${p.price?p.price*cart[p.id]+' ريال':'كم السعر؟'}`),
+  t?`المجموع: ${t} ريال`:'',v('f-name')&&'الاسم: '+v('f-name'),v('f-when')&&'الموعد: '+v('f-when'),v('f-note')&&'ملاحظات: '+v('f-note')].filter(Boolean).join('\n');
+};
+const total=()=>items.reduce((s,p)=>s+p.price*(cart[p.id]||0),0);
+const link=()=>{$('send').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}`};
+const draw=()=>{
+ const on=items.filter(p=>cart[p.id]);
+ for(const p of items)$('a-'+p.id).innerHTML=cart[p.id]?qty(p):`<button class="btn" type="button" data-d="1" data-id="${p.id}" aria-label="أضف ${p.name} للسلة">أضف للسلة</button>`;
+ $('rows').innerHTML=on.map(p=>`<div class="row"><img src="${src(p)}" alt=""><div><strong>${p.full}</strong>${p.price*cart[p.id]} ريال${p.was?` <s>${p.was*cart[p.id]}</s>`:''}</div>${qty(p)}</div>`).join('');
+ $('count').textContent=on.reduce((s,p)=>s+cart[p.id],0);
+ $('total').textContent=total();
+ $('empty').hidden=on.length>0;$('full').hidden=!on.length;link();save();
+};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(!b)return;
+ const {id,d}=b.dataset,host=b.closest('#rows')?'rows':'a-'+id;
+ cart[id]=Math.min(99,(cart[id]||0)+ +d);if(cart[id]<1)delete cart[id];
+ draw();($(host).querySelector(`[data-id="${id}"][data-d="${d}"]`)||$(host).querySelector('button')||$('close')).focus({preventScroll:true});
+});
+$('open').onclick=()=>dlg.showModal();
+$('close').onclick=()=>dlg.close();
+$('back').onclick=()=>{dlg.close();$('boxes').scrollIntoView()};
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+F.forEach(i=>$(i).oninput=()=>{link();save()});
+try{const s=JSON.parse(localStorage.getItem('popjar'));if(s){for(const p of items){const n=s.cart?.[p.id]|0;if(n>0)cart[p.id]=n}F.forEach((i,k)=>$(i).value=s.f?.[k]||'')}}catch{}
+draw();
+
+
+/* ===== الحركة: مسرح واحد ثابت، والتمرير يحرك المشاهد. لكل نقلة حركة مختلفة ===== */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
+const cl=x=>Math.min(1,Math.max(0,x)),seg=(p,a,b)=>cl((p-a)/(b-a)),mix=(a,b,t)=>a+(b-a)*t;
+const io=x=>x<.5?4*x**3:1-4*(1-x)**3,out=x=>1-(1-x)**3,inn=x=>x**3;
+const back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2;
+const stage=$('top'),pin=$('pin'),film=$('film'),links=[...document.querySelectorAll('#tabs a')];
+const FIRST=2.7,STEP=1.5,MOVE=.9,scenes=[...document.querySelectorAll('.scene')].map((el,i)=>({el,at:i?FIRST+(i-1)*STEP:1.45,tr:el.dataset.tr,bg:el.dataset.bg.split(',').map(Number),prod:el.querySelector('.prod'),say:[...el.querySelector('.say').children],line:el.querySelector('.cost i'),num:el.querySelector('.num'),seal:el.querySelector('.seal')}));
+const END=FIRST+(scenes.length-1)*STEP,TOTAL=END+1;
+for(const b of document.querySelectorAll('.big'))b.innerHTML=[...b.textContent].map(c=>`<span>${c}</span>`).join('');
+scenes.forEach(s=>s.letters=[...s.el.querySelectorAll('.big span')]);
+/* دخول (i) وخروج (o) المنتج في كل نقلة، t من 0 إلى 1 */
+const fx={
+ wheel:{i:t=>`translateY(95vh) rotate(${(1-out(t))*80}deg) translateY(-95vh)`,o:t=>`translateY(95vh) rotate(${-inn(t)*80}deg) translateY(-95vh)`},
+ dolly:{i:t=>`scale(${mix(.04,1,io(t))}) rotate(${(1-io(t))*-50}deg)`,o:t=>`scale(${1+inn(t)*4.5}) rotate(${t*18}deg)`,fade:1},
+ iris:{i:t=>`scale(${mix(.55,1,back(t))}) rotate(${(1-out(t))*14}deg)`,o:t=>`scale(${1-t*.25})`},
+ drop:{i:t=>`translateY(${-(1-back(t))*105}vh) rotate(${(1-back(t))*-28}deg)`,o:t=>`translateY(${inn(t)*115}vh) rotate(${inn(t)*24}deg)`},
+ flip:{i:t=>`perspective(1400px) rotateY(${mix(-90,0,out(seg(t,.12,1)))}deg) scale(${mix(.8,1,t)})`,o:t=>`perspective(1400px) rotateY(${seg(t,0,.62)*90}deg) scale(${1-t*.2})`,cut:.62},
+ roll:{i:t=>`translateX(${-(1-out(t))*105}vw) rotate(${-(1-out(t))*360}deg)`,o:t=>`translateX(${inn(t)*110}vw) rotate(${inn(t)*40}deg)`},
+ tumble:{i:t=>`translate(${(1-out(t))*-90}vw,${-Math.abs(Math.sin(t*Math.PI*2))*(1-t)*26}vh) rotate(${(1-out(t))*-300}deg)`,o:t=>`translateX(${inn(t)*115}vw) rotate(${inn(t)*260}deg)`}
+};
+/* كوكيز وورود السكر تطير مع كل نقلة */
+const rnd=n=>{const x=Math.sin(n*127.1+11)*43758.5;return x-Math.floor(x)};
+const kinds=['c-cookie','c-pink','c-white','c-cookie','c-pink2','c-bow'];
+const bits=Array.from({length:14},(_,i)=>{const e=new Image;e.src=`img/${kinds[i%6]}.webp`;e.alt='';e.width=(34+rnd(i)*(i%3?56:110))*(innerWidth<821?.6:1);$('bits').append(e);return{e,x:rnd(i+40),v:.7+rnd(i+80)*.8,d:rnd(i+120)*.3,r:rnd(i+160)*720-360}});
+let W,H,U,dx,dy,now=-1,busy=0,lastW=0;
+const measure=()=>{
+ W=innerWidth;H=pin.offsetHeight;U=(stage.offsetHeight-H)/END;
+ const p=scenes[0].prod;p.style.transform='none';dx=W/2-(p.offsetLeft+p.offsetWidth/2);dy=H*.52-(p.offsetTop+p.offsetHeight/2);
+ [['boxes',2.5],['occasions',scenes[3].at+MOVE+.15],['treats',scenes[6].at+MOVE+.15]].forEach(([i,u])=>$(i).style.top=u*U+'px');
+};
+const speak=(s,a,b)=>s.say.forEach((e,i)=>{const v=out(seg(a,i*.12,.52+i*.12));e.style.opacity=v*(1-b);e.style.transform=`translateY(${(1-v)*70-b*60}px)`});
+const vis=(e,on)=>{e.style.visibility=on?'visible':'hidden'};
+const frame=()=>{
+ busy=0;const y=scrollY;if(now<0)now=y;now+=(y-now)*.16;if(Math.abs(y-now)<.4)now=y;
+ const u=now/U;
+ /* الافتتاحية: الغطاء يطير والكاميرا تعبر بين الحروف */
+ const early=u<1.5;vis($('hero'),early);
+ if(early){
+  const g=$('gap');$('word').style.transformOrigin=`${g.offsetLeft+g.offsetWidth/2}px 52%`;$('word').style.transform=`scale(${Math.exp(3.4*seg(u,.12,1.4)**1.5)})`;
+  const j=seg(u,.08,1)**1.6;$('pot').style.transform=`translateY(${j*175}vh) scale(${1+j*.5})`;vis($('pot'),early&&u<1);
+  const l=out(seg(u,0,.5));$('lid').style.transform=`translate(${l*8}%,${-l*38}%) rotate(${-l*28}deg)`;
+  $('intro').style.opacity=1-seg(u,.05,.3);vis($('intro'),u<.3);
+ }
+ let bg=scenes[0].bg,act=-1;
+ scenes.forEach((s,i)=>{
+  const nx=scenes[i+1],t=i?seg(u,s.at,s.at+MOVE):seg(u,1.45,2.35),x=nx?seg(u,nx.at,nx.at+MOVE):0,on=(i?t>0:u>.45)&&x<1;
+  vis(s.el,on);if(t>.4)act=i;
+  if(i&&t>0)bg=bg.map((c,k)=>mix(c,s.bg[k],s.tr==='iris'?(t>=1?1:0):t));
+  if(!on)return;
+  if(s.prod){
+   let tf='',op=1;
+   if(x>0){const f=fx[nx.tr];tf=f.o(x);if(f.fade)op=1-seg(x,.45,.85);if(f.cut&&x>=f.cut)op=0}
+   else if(!i){const a=io(seg(u,.45,1.5)),m=1-io(seg(u,1.5,2.15));tf=`translate(${dx*m}px,${dy*m}px) scale(${mix(.08,1,a)}) rotate(${(1-a)*-160}deg)`}
+   else{const f=fx[s.tr],e=seg(t,f.cut?.45:.12,1);tf=f.i(e);if(f.cut&&e<=.12)op=0}
+   s.prod.style.transform=tf;s.prod.style.opacity=op;
+  }
+  if(s.tr==='iris'){s.el.style.clipPath=t<1?`circle(${io(t)*Math.hypot(W,H)*.56}px at 50% 52%)`:'none';if(nx)s.el.style.background=t<1?`rgb(${s.bg})`:'none'}
+  const a=i?seg(t,.5,1.0):seg(u,1.85,2.4),b=seg(x,0,.4);speak(s,a,b);
+  if(s.line)s.line.style.transform=`scaleX(${out(seg(a,.4,1))})`;
+  if(s.num){s.num.style.transform=`translateY(${(1-out(a))*40-inn(x)*60}vh)`;s.num.style.opacity=a*(1-b)}
+  if(s.seal)s.seal.style.transform=`scale(${Math.max(0,back(seg(t,.72,1)))}) rotate(-12deg)`;
+  s.letters.forEach((e,k)=>{const v=out(seg(t,.2+k*.045,.55+k*.045)),w=inn(seg(x,k*.03,.55+k*.03));e.style.transform=`translateY(${((1-v)*(k%2?130:-130)-w*140)}%)`;e.style.opacity=Math.min(v,1-w)});
+ });
+ pin.style.backgroundColor=`rgb(${bg.map(Math.round)})`;
+ /* الأجسام الطائرة */
+ let tr=-1;for(const s of scenes)if(s.at<=u&&u<s.at+MOVE+.1)tr=(u-s.at)/(MOVE+.1);
+ for(const b of bits){const k=seg(tr,b.d,b.d+.7);const on=tr>=0&&k>0&&k<1;vis(b.e,on);if(on)b.e.style.transform=`translate3d(${(b.x+(b.x-.5)*k*.5)*W-40}px,${mix(H*1.12,-H*.25,k**(1/b.v))}px,0) rotate(${b.r*k}deg)`}
+ $('tabs').classList.toggle('on',u>2.1&&u<END-1);$('bar').classList.toggle('solid',now>U*END+H-90);
+ const c=act>=6?2:act>=3?1:0;links.forEach((a,i)=>i===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+ const play=u>END-1&&now<U*END+H;if(play&&film.paused)film.play().catch(()=>{});else if(!play&&!film.paused)film.pause();
+ if(now!==y)tick();
+};
+const tick=()=>{if(!busy){busy=1;requestAnimationFrame(frame)}};
+if(calm){film.controls=true;$('boxes').remove();$('occasions').remove();$('treats').remove();$('s-small').id='boxes';$('s-newborn').id='occasions';$('s-cake').id='treats'}
+else{
+ root.classList.add('go');measure();
+ addEventListener('scroll',tick,{passive:true});
+ addEventListener('resize',()=>{if(innerWidth!==lastW||innerWidth>820){lastW=innerWidth;measure()}tick()});
+ addEventListener('load',()=>{measure();tick()});document.fonts?.ready.then(()=>{measure();tick()});tick();
+}
+}
+</script>
+</body>
+</html>
